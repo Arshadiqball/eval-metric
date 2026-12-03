@@ -1,0 +1,10 @@
+{
+  "schema": [
+    "exact_match",
+    "citation_present"
+  ],
+  "used": [
+    "exact_match",
+    "citation_present"
+  ]
+}
